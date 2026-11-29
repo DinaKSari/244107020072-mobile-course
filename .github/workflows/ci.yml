@@ -1,10 +1,30 @@
 name: ci
-on: [pull_request]
+
+on:
+  pull_request:
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: 13-week-13-ci-cd-automation/week5_offline_notes
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: subosito/flutter-action@v2
-      - run: flutter analyze
-      - run: flutter test
+        with:
+          flutter-version: '3.47.1'
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test
+        run: flutter test
