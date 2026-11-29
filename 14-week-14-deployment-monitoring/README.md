@@ -18,3 +18,6 @@ jawab: Isi catatan, Email atau password, Token atau API key, nama identiitas pen
 ![3](screenshots/nambah-tester.png)
 ![4](screenshots/notes.png)
 ![5](screenshots/distribusi.png)
+
+# terhubung ke Crashlytics/Analytics (Tapi aplikasi saya tidak crash jadi belum dapat laporan crash)
+![crash](screenshots/crash.png)
