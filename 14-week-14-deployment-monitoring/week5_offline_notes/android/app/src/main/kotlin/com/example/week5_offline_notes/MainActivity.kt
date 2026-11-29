@@ -1,4 +1,4 @@
-package com.example.week5_offline_notes
+package com.week5_offline_notes
 
 import io.flutter.embedding.android.FlutterActivity
 
